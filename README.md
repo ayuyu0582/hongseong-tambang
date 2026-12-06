@@ -9,18 +9,6 @@
 - 틀려도 괜찮아요. 힌트를 보고 다시 골라요.
 - 설치나 로그인 없이 주소만 열면 돼요.
 
-<img src="screenshots/wide.jpg" alt="컴퓨터에서 본 화면" width="760">
-
-## 화면 사진
-
-| 첫 화면 | 걸어서 탐방 | 장소 설명 | 퀴즈 |
-| :---: | :---: | :---: | :---: |
-| <img src="screenshots/0-start.jpg" width="185"> | <img src="screenshots/1-walk.jpg" width="185"> | <img src="screenshots/2-card.jpg" width="185"> | <img src="screenshots/3-quiz.jpg" width="185"> |
-
-| 도장 받기 | 도장판 | 미션 탐방 | 밤과 눈 |
-| :---: | :---: | :---: | :---: |
-| <img src="screenshots/4-stamp.jpg" width="185"> | <img src="screenshots/5-board.jpg" width="185"> | <img src="screenshots/6-mission.jpg" width="185"> | <img src="screenshots/7-night.jpg" width="185"> |
-
 ## 놀이 방법
 
 | 하는 일 | 방법 |
